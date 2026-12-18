@@ -1,0 +1,13 @@
+{
+  "customers": [
+    {"id":"c-rina","name":"Rina Das","phone":"TEST-9000000001"},
+    {"id":"c-suman","name":"Suman Ghosh","phone":"TEST-9000000002"},
+    {"id":"c-meera","name":"Meera Paul","phone":"TEST-9000000003"}
+  ],
+  "orders": [
+    {"id":"ord-1001","customerId":"c-rina","items":[{"name":"atta","qty":5,"unit":"kg"},{"name":"mustard oil","qty":1,"unit":"L"}],"total":700,"paid":250,"status":"delivery","createdAt":"2026-12-12T10:00:00.000Z","dueDate":"2026-12-15"},
+    {"id":"ord-1002","customerId":"c-suman","items":[{"name":"rice","qty":10,"unit":"kg"}],"total":620,"paid":620,"status":"delivery","createdAt":"2026-12-15T08:30:00.000Z","dueDate":"2026-12-15"}
+  ],
+  "payments": [{"id":"pay-1","customerId":"c-rina","amount":250,"createdAt":"2026-12-12T10:05:00.000Z","note":"Half payment for ord-1001"}],
+  "promises": []
+}
